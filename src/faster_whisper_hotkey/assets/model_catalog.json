@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "author": "handy-computer",
-  "generated": "2026-11-17",
+  "generated": "2026-12-11",
   "repos": [
     {
       "id": "handy-computer/Breeze-ASR-25-gguf",
@@ -81,6 +81,28 @@
       ]
     },
     {
+      "id": "handy-computer/cohere-transcribe-2.0-gguf",
+      "files": [
+        "cohere-transcribe-2.0-BF16.gguf",
+        "cohere-transcribe-2.0-F16.gguf",
+        "cohere-transcribe-2.0-Q4_K_M.gguf",
+        "cohere-transcribe-2.0-Q5_K_M.gguf",
+        "cohere-transcribe-2.0-Q6_K.gguf",
+        "cohere-transcribe-2.0-Q8_0.gguf"
+      ]
+    },
+    {
+      "id": "handy-computer/cohere-transcribe-2.0-nano-gguf",
+      "files": [
+        "cohere-transcribe-2.0-nano-BF16.gguf",
+        "cohere-transcribe-2.0-nano-F16.gguf",
+        "cohere-transcribe-2.0-nano-Q4_K_M.gguf",
+        "cohere-transcribe-2.0-nano-Q5_K_M.gguf",
+        "cohere-transcribe-2.0-nano-Q6_K.gguf",
+        "cohere-transcribe-2.0-nano-Q8_0.gguf"
+      ]
+    },
+    {
       "id": "handy-computer/cohere-transcribe-arabic-07-2026-gguf",
       "files": [
         "cohere-transcribe-arabic-07-2026-BF16.gguf",
@@ -119,6 +141,17 @@
         "Fun-ASR-Nano-2512-Q5_K_M.gguf",
         "Fun-ASR-Nano-2512-Q6_K.gguf",
         "Fun-ASR-Nano-2512-Q8_0.gguf"
+      ]
+    },
+    {
+      "id": "handy-computer/gigaam-multilingual-v2-e2e-rnnt-gguf",
+      "files": [
+        "gigaam-multilingual-v2-e2e-rnnt-F16.gguf",
+        "gigaam-multilingual-v2-e2e-rnnt-F32.gguf",
+        "gigaam-multilingual-v2-e2e-rnnt-Q4_K_M.gguf",
+        "gigaam-multilingual-v2-e2e-rnnt-Q5_K_M.gguf",
+        "gigaam-multilingual-v2-e2e-rnnt-Q6_K.gguf",
+        "gigaam-multilingual-v2-e2e-rnnt-Q8_0.gguf"
       ]
     },
     {
@@ -163,6 +196,17 @@
         "gigaam-v3-rnnt-Q5_K_M.gguf",
         "gigaam-v3-rnnt-Q6_K.gguf",
         "gigaam-v3-rnnt-Q8_0.gguf"
+      ]
+    },
+    {
+      "id": "handy-computer/gigaam-v4-e2e-rnnt-gguf",
+      "files": [
+        "gigaam-v4-e2e-rnnt-F16.gguf",
+        "gigaam-v4-e2e-rnnt-F32.gguf",
+        "gigaam-v4-e2e-rnnt-Q4_K_M.gguf",
+        "gigaam-v4-e2e-rnnt-Q5_K_M.gguf",
+        "gigaam-v4-e2e-rnnt-Q6_K.gguf",
+        "gigaam-v4-e2e-rnnt-Q8_0.gguf"
       ]
     },
     {
@@ -409,6 +453,14 @@
       ]
     },
     {
+      "id": "handy-computer/Nemotron-3-Diarization-gguf",
+      "files": [
+        "Nemotron-3-Diarization-BF16.gguf",
+        "Nemotron-3-Diarization-F16.gguf",
+        "Nemotron-3-Diarization-Q8_0.gguf"
+      ]
+    },
+    {
       "id": "handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf",
       "files": [
         "nemotron-3.5-asr-streaming-0.6b-F16.gguf",
@@ -417,6 +469,17 @@
         "nemotron-3.5-asr-streaming-0.6b-Q5_K_M.gguf",
         "nemotron-3.5-asr-streaming-0.6b-Q6_K.gguf",
         "nemotron-3.5-asr-streaming-0.6b-Q8_0.gguf"
+      ]
+    },
+    {
+      "id": "handy-computer/nemotron-labs-unified-asr-0.6b-gguf",
+      "files": [
+        "nemotron-labs-unified-asr-0.6b-F16.gguf",
+        "nemotron-labs-unified-asr-0.6b-F32.gguf",
+        "nemotron-labs-unified-asr-0.6b-Q4_K_M.gguf",
+        "nemotron-labs-unified-asr-0.6b-Q5_K_M.gguf",
+        "nemotron-labs-unified-asr-0.6b-Q6_K.gguf",
+        "nemotron-labs-unified-asr-0.6b-Q8_0.gguf"
       ]
     },
     {
@@ -596,6 +659,14 @@
       ]
     },
     {
+      "id": "handy-computer/sava-gguf",
+      "files": [
+        "sava-F16.gguf",
+        "sava-F32.gguf",
+        "sava-Q8_0.gguf"
+      ]
+    },
+    {
       "id": "handy-computer/SenseVoiceSmall-gguf",
       "files": [
         "SenseVoiceSmall-F16.gguf",
@@ -610,6 +681,14 @@
       "id": "handy-computer/silero-vad-v6.2-gguf",
       "files": [
         "silero-vad-v6.2-F32.gguf"
+      ]
+    },
+    {
+      "id": "handy-computer/smart-turn-v3.2-gguf",
+      "files": [
+        "smart-turn-v3.2-F16.gguf",
+        "smart-turn-v3.2-F32.gguf",
+        "smart-turn-v3.2-Q8_0.gguf"
       ]
     },
     {

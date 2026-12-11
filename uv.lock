@@ -363,7 +363,7 @@ requires-dist = [
     { name = "requests", specifier = ">=2.34.2" },
     { name = "sounddevice", specifier = ">=0.5.5" },
     { name = "soundfile", specifier = ">=0.14.0" },
-    { name = "transcribe-cpp", specifier = ">=0.4.2" },
+    { name = "transcribe-cpp", specifier = ">=0.6.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -1153,27 +1153,27 @@ wheels = [
 
 [[package]]
 name = "transcribe-cpp"
-version = "0.4.2"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "transcribe-cpp-native" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/54/ff/745157c886700c7559e9479fe4e27b3dcc267a5d88c8956a01341567c642/transcribe_cpp-0.4.2.tar.gz", hash = "sha256:946e7fe8cf228adbaf7c2fb6f541c1c9ed9abe19a2abe546862755a23a49500b", size = 116439, upload-time = "2026-11-12T11:33:44.242Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5e/06/fd241c1b8786cba5a6be39217ed9ecd14e95cccf0824059daf077cbbf89e/transcribe_cpp-0.6.0.tar.gz", hash = "sha256:d1e9662dac8ca476acc26bb1383d682b2ecbf55607e9ef6e9295bcc520707d04", size = 130929, upload-time = "2026-12-07T14:42:06.361Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b3/fa/7bbe86d8d8ce396943615dfb649dbcc524442141241854ab7e904358cb15/transcribe_cpp-0.4.2-py3-none-any.whl", hash = "sha256:dbbdef5febf1f786730ef1bb038f732cd2264b544aa1177ff335ef061741bb2e", size = 47640, upload-time = "2026-11-12T11:33:29.823Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/92/2350316ca99dde116d9e596161ad06df46899e982db027a5da379b22cb34/transcribe_cpp-0.6.0-py3-none-any.whl", hash = "sha256:332a5bd73a62b6d63d6b2f06e4b52d9b3c2322de3674ba34609e75947cfae6b1", size = 53215, upload-time = "2026-12-07T14:41:53.012Z" },
 ]
 
 [[package]]
 name = "transcribe-cpp-native"
-version = "0.4.2"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/28/74/7ba0b477bb4ae0bcb5ee9a44d98f4af33f3e32d6041b24e71204aa3059ae/transcribe_cpp_native-0.4.2.tar.gz", hash = "sha256:3f0b2d6d9958322c5efd8b3b005187a4e725334d4fb1e5c8ea7067fd931b6a08", size = 4548172, upload-time = "2026-11-12T11:33:45.581Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/40/a6/fc16611363ae7ac2c974f9e88ffe3877638b641a923dc19fdef77bd3c784/transcribe_cpp_native-0.6.0.tar.gz", hash = "sha256:24ad609713d93c960638a1b7a981563ef8ebaa59552f076b495cb1c9b0e7b861", size = 5234510, upload-time = "2026-12-07T14:42:07.852Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/74/64/2881eb2784c12cc897b37f48bbdd88e55f803c63b5498fbf0b8c9b1d1d52/transcribe_cpp_native-0.4.2-py3-none-macosx_11_0_arm64.whl", hash = "sha256:23e015303788951042a0a9c325be83618dee9bfd239432147e25b725b83034f0", size = 2466563, upload-time = "2026-11-12T11:33:31.327Z" },
-    { url = "https://files.pythonhosted.org/packages/76/1a/f0365214a2edb11a61ce22d4611c1c2284e7392162fdcd9cf0b77a5aa676/transcribe_cpp_native-0.4.2-py3-none-macosx_11_0_x86_64.whl", hash = "sha256:37b82dd7da57720a669c44067da5a941c8b1b468ced023cb7af59d39506c67a6", size = 1609613, upload-time = "2026-11-12T11:33:33.262Z" },
-    { url = "https://files.pythonhosted.org/packages/c0/3d/8f9de51066a9b9d394c85ec7b8a3d14d1e35b9b7dcaaf1be5fc03d3bce7a/transcribe_cpp_native-0.4.2-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:00d82f9bb0a4f9693a1348f9aa5a261ecea7b566f79e7a7019c7c7954f7cd073", size = 18349726, upload-time = "2026-11-12T11:33:35.543Z" },
-    { url = "https://files.pythonhosted.org/packages/66/0d/498b2594f28f6320c2397884e1a4376da7b5b297f97ea8895dc6659a6c2c/transcribe_cpp_native-0.4.2-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:4010dba73291b92b9cb70ca2673ed7e9ea1d4f8a9029efb942d5de0cb0900785", size = 22806649, upload-time = "2026-11-12T11:33:38.469Z" },
-    { url = "https://files.pythonhosted.org/packages/64/fe/1c76d4afdc60e993db819c89af80719f0fb654180286581f6c6ccb287235/transcribe_cpp_native-0.4.2-py3-none-win_amd64.whl", hash = "sha256:64bc2f383b27fdd3a31e84232df4ecfe063bfd08879a17f13136b7a27c1903d2", size = 18274526, upload-time = "2026-11-12T11:33:41.563Z" },
+    { url = "https://files.pythonhosted.org/packages/83/61/045b4540cae41707f09c71b584cf2dfcca9662b874f48fe8ce8a082fba6d/transcribe_cpp_native-0.6.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:cd55e62b8f164acb44d2a097c1b45ae919d37d819f2b6d86150b08bef44595f8", size = 2838179, upload-time = "2026-12-07T14:41:54.426Z" },
+    { url = "https://files.pythonhosted.org/packages/f1/e8/33404c69d30d24dc1284877f4259b72ca0e363e69f8d13db37a965548aed/transcribe_cpp_native-0.6.0-py3-none-macosx_11_0_x86_64.whl", hash = "sha256:be75e6640b4cde75d05aec55c8498f64bfab6d945c45cc5fde8946afe40b9d51", size = 1925999, upload-time = "2026-12-07T14:41:56.249Z" },
+    { url = "https://files.pythonhosted.org/packages/17/b6/905482118cf5a6ea1a26fd59ef6aa3aa80f12b9d0e30ca9e08ab2aa04557/transcribe_cpp_native-0.6.0-py3-none-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:31e6657b3d9f10c2feb9a2b5988f08dda54ffd6c055c583bce774ab9ebc5f789", size = 18510152, upload-time = "2026-12-07T14:41:58.354Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/91/ef1aaf3a0c59aab00cee9c0c7fc86491684b0d2a8f290a9a9fb9b34eed43/transcribe_cpp_native-0.6.0-py3-none-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:3e3bad2ba39de3ba6ebd3e9bee2a7a8bc50cf90e016394ba5be4d9703af90fbb", size = 22884839, upload-time = "2026-12-07T14:42:01.311Z" },
+    { url = "https://files.pythonhosted.org/packages/c1/f5/ec28c26e2b922bf108620beff7526b222820f6ed9608ab3216de38f7cb8f/transcribe_cpp_native-0.6.0-py3-none-win_amd64.whl", hash = "sha256:962831b15077339d2b2fbf3a70d8ade163e67941577f5ffbee3797e5a7d20d4f", size = 18283895, upload-time = "2026-12-07T14:42:04.2Z" },
 ]
 
 [[package]]

@@ -45,7 +45,7 @@ dependencies = [
     "requests>=2.34.2",
     "pyperclip>=1.11.0",
     "soundfile>=0.14.0",
-    "transcribe-cpp>=0.4.2",
+    "transcribe-cpp>=0.6.0",
 ]
 
 # DEV TOOLS (kept in the lock so `uv sync` doesn't prune them)
